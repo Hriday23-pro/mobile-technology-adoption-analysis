@@ -1,17 +1,20 @@
 # Mobile Technology Adoption Analysis
 
-Research paper and SPSS syntax for a survey on factors associated with intention to adopt mobile technology.
+Research paper and SPSS materials for a survey on factors associated with intention to adopt mobile technology.
 
 ## Files
 
 - `Impact of Effort Expectancy and Performance Expectancy on Adoption Intention of Mobile Technology.pdf` — research paper and aggregate findings.
+- `Mobile Technology Survey Data.sav` — SPSS dataset for 70 survey respondents, with demographic categories and composite construct scores. Respondent permission for public sharing has been confirmed.
 - `SPSS Commands.sps` — syntax for frequencies, descriptive statistics, factor analysis, correlations, and regression.
 
 ## Run the analysis
 
-Open the survey dataset in IBM SPSS Statistics, then open and run `SPSS Commands.sps`.
+1. Open `Mobile Technology Survey Data.sav` in IBM SPSS Statistics.
+2. Open `SPSS Commands.sps`.
+3. Run the syntax.
 
-The respondent-level dataset is not included in this public repository. The original form export contains names and submission timestamps, and the SPSS file contains row-level demographic and survey responses.
+The separate raw form export is not included because it contains respondents' names and submission timestamps.
 
 ## Study note
 
